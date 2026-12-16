@@ -24,6 +24,18 @@
     <h1>Breads, Pastries, and Cakes</h1>
     <p>Every item is baked fresh daily. Listed prices are typical ranges—no online checkout is required, and you can submit a pre-order request anytime on our contact page.</p>
 
+    <section aria-label="Interactive Menu and Favorites">
+      <h2>Browse &amp; Save Favorites</h2>
+      <div>
+        <button type="button" data-category-filter="All">All Items</button>
+        <button type="button" data-category-filter="Breads">Breads</button>
+        <button type="button" data-category-filter="Pastries">Pastries</button>
+        <button type="button" data-category-filter="Cakes">Cakes</button>
+      </div>
+      <div id="favorites-summary"></div>
+      <div id="interactive-catalog"></div>
+    </section>
+
     <section>
       <h2>Artisan Breads</h2>
       <p>Crusty loaves fermented slowly for rich flavor and open crumb. Price range: $6 – $11 per loaf.</p>
@@ -55,5 +67,6 @@
   <footer>
     <p>&copy; 2026 North Star Bakery. Handmade in the neighborhood.</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
